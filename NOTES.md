@@ -27,3 +27,19 @@
 - **2610.06522, Huang & Zhang.** 11 models, replayed with the user's line deleted as the control. Model rankings under opinion lines and dispute lines are almost unrelated, and effects are larger near the decision boundary.
 - **2609.09090, Tang et al.** SPINE: up to 25 adaptive turns. The correct position stays in the reasoning trace in 50-89% of collapses.
 - **2608.12645, Zhao et al.** Frontier models as judges flip 25-71% of verdicts under static pushback; successful pressure mostly makes verdicts worse.
+
+## Motivated reasoning: the same evidence, read differently
+
+- **2608.28623, Islam et al.** Images, five models, five kinds of pressure, starting from right answers only. Labels where reasoning first gives way, including shifts in how the model says it reads the image. Restoring the model's own unpressured reasoning recovers 79.2% of sycophantic answers on visual maths and 31.4% on pathology. The authors call the onset labels exploratory.
+- **2509.00529, Cho et al.** Summaries of 200 Swiss Federal Supreme Court decisions under assigned roles. Adversarial roles include fewer facts; favourability differences are small in the automatic scores and clearer in the human ratings. The role is an explicit instruction.
+- **2510.27328, Lu et al.** Steering one internal direction changes a model's stance and the support it gathers for it.
+- **2506.20020, Dash et al.** Assigned political personas evaluate the same kind of numeric evidence better when the answer suits the persona.
+- **2608.00339, Yang.** Agents reach different conclusions from identical data when the framing matches their prior beliefs; evidence for selective analysis is described as suggestive.
+- **2601.16130, Pate et al.** A counterpoint: without personas, base models do not reproduce human motivated reasoning in four replicated studies.
+
+## Law and judgment under pressure
+
+- **2612.10749, Kim et al.** Repeated pressure on binary judgments, including split-vote European Court of Human Rights cases. Asks whether a changed verdict persists after unrelated turns.
+- **2606.13931, Zhang et al.** Legal consultation benchmark; describes models adopting the client's framing as the premise of their analysis.
+- **2608.21409, Molfetta et al.** Models over-trust authoritative but false legal references, more than in medicine.
+- **2511.10871, Rabbani et al.** Recasting a factual question as judging a speaker changes verdicts and their stability under a simple rebuttal.
